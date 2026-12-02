@@ -34,6 +34,7 @@ __pycache__/
 venv/
 env/
 .tools/instaagent-venv/
+.tools/
 .tools/google-flow-agent-mcp/
 .tools/google-flow-mcp/
 
@@ -69,4 +70,7 @@ temp/
 instagram/flow-output/
 instagram/runs/*/clips/
 instagram/runs/*/final.mp4
+instagram/**/production.json
+instagram/Gut-test-pilot/aryana-podcast-reference.png
+Downloaded Reels/
 

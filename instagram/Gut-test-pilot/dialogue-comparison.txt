@@ -1,0 +1,46 @@
+VIDEO-65052: SOURCE DIALOGUE AND MY HINGLISH SCRIPT
+
+SOURCE: User-provided Video-65052.mp4 (37.2 seconds)
+
+IMPORTANT: The following is reconstructed from the English captions visible on the video, sampled throughout its duration. I have not independently transcribed or listened to the audio, so this is not verified as a word-for-word audio transcript. Punctuation and sentence joins are inferred.
+
+ORIGINAL VIDEO — ON-SCREEN CAPTION RECONSTRUCTION
+
+Hook: Have you tried the after food gut test?
+
+1. 30 minutes after food, if you're feeling sleepy, then that means that your blood sugar levels are crashing.
+
+2. If you end up burping a lot after your meals, then it means low stomach acid.
+
+3. If you're bloated 30 minutes after a meal, that means that you have poor digestive enzymes.
+
+4. If you are feeling tightness on your chest, it means you have food intolerance.
+
+5. And if you have to go straight to the washroom after you've eaten food, it means that you have some form of gut dysbiosis.
+
+Closing: So do you feel any of these things? If yes, get in touch, we can help. Comment “gut reset”. Let's get started.
+
+MY HINGLISH SCRIPT — THE FOUR-SCENE VERSION I PREVIOUSLY WROTE
+
+Scene 1:
+“Khaane ke baad neend ya burping hoti hai? Neend aane ka matlab hamesha sugar crash nahi hota. Burping bhi hawa nigalne se ho sakti hai.”
+
+Scene 2:
+“Bloating ka matlab enzyme deficiency zaroori nahi. Aur khaane ke baad washroom jaana kabhi normal gut reflex bhi ho sakta hai, bacterial imbalance ka proof nahi.”
+
+Scene 3:
+“Chest tightness ko food intolerance mat maaniye. Pressure theek na ho, ya saans phoole, paseena aaye ya dard baazu ya jabde tak jaaye, turant emergency help lijiye.”
+
+Scene 4:
+“Yeh symptoms ek single cause confirm nahi karte. Agar baar-baar ho rahe hain, toh apne meals aur symptoms note kijiye aur doctor se baat kijiye.”
+
+ANALYSIS — WHAT I DID WRONG
+
+1. I changed the video's purpose. The source presents five after-meal symptoms and associates each with a possible explanation. My draft mostly disputes those links and gives alternatives, so it reads like a rebuttal rather than the informative adaptation requested.
+2. I did not first establish a complete audio transcript. I relied on sampled on-screen captions and should not have implied that I had extracted all the original dialogue.
+3. I dropped details and compressed too aggressively: the source's 30-minute context, original hook, and explicit association between every symptom and its proposed cause did not all survive clearly. I also changed the original order by moving the washroom point before chest tightness.
+4. My wording is repetitive and defensive: “nahi hota”, “zaroori nahi”, “proof nahi”, and “mat maaniye” dominate. It doesn't follow the user's engaging explanatory podcast style.
+5. I turned one scene into an urgent-warning section and another into a general close, leaving too little time to develop the five source points within the user's 40-second target.
+6. I did not preserve the source's interactive closing or discuss whether the creator's “gut reset” offer applies to Aryana. I should not imply a service or product that the user has not offered.
+7. Health accuracy still matters: the source presents symptom-to-cause statements as definite diagnoses, which cannot be inferred from symptoms alone. An improved version should retain the topic and proposed connection where medically supportable, clearly qualify uncertainty, and treat chest pressure with appropriate urgency rather than present food intolerance as certain.
+8. I should have proposed a concise script with realistic timing and then let the user review it, instead of assuming four generated 10-second scenes would necessarily end under 40 seconds.

@@ -1,4 +1,4 @@
-# InstaAgent production brief
+# ReelAgent production brief
 
 ## Goal
 
@@ -27,7 +27,7 @@ Research 5–6 currently performing Instagram reels in health and wellness, use 
 
 ## Audience and language
 
-The primary audience is in India. Scripts should use a natural mix of Hindi and English, guided by the user's reference video. The first sleep pilot was drafted in English before this direction was supplied and needs revision after the user's review. The user will provide detailed feedback; wait for explicit approval of both script and visuals before generating video.
+The primary audience is in India. Scripts should use **English-leaning Hinglish (~70% English, 30% Hindi—flexible, not strict)**: keep the core sentences and explanations in natural English, and weave in light, relatable Hindi phrases for warmth and punch (e.g., *"If you're drinking 3 litres of water and still feel tired, yeh dekho!"*). Avoid Hindi-heavy phrasing. The first sleep pilot was drafted in English before this direction was supplied and needs revision after the user's review. The user will provide detailed feedback; wait for explicit approval of both script and visuals before generating video.
 
 ## Scene-writing example
 

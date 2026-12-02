@@ -97,9 +97,9 @@ def main():
         try:
             import imageio_ffmpeg
         except ImportError as exc:
-            raise ValueError('Install imageio-ffmpeg in the InstaAgent virtual environment.') from exc
+            raise ValueError('Install imageio-ffmpeg in the ReelAgent virtual environment.') from exc
         ffmpeg = imageio_ffmpeg.get_ffmpeg_exe()
-        with tempfile.TemporaryDirectory(prefix='instaagent-') as tmp:
+        with tempfile.TemporaryDirectory(prefix='reelagent-') as tmp:
             normalized = []
             for i, clip in enumerate(clips):
                 out = Path(tmp) / f'{i:03}.mp4'

@@ -1,6 +1,10 @@
-# InstaAgent
+# ReelAgent
 
-InstaAgent is a workspace for producing Indian health and wellness podcast reels with Aryana. Ask Codex: “Use InstaAgent to research one health reel and prepare a video.” The workflow is defined in [.agents/skills/ig-producer/SKILL.md](.agents/skills/ig-producer/SKILL.md).
+ReelAgent is a workspace for producing Indian health and wellness podcast reels with Aryana. Ask Codex: “Use ReelAgent to research one health reel and prepare a video.” The workflow is organized into dedicated skills:
+- **Reel Discovery & Download**: [.agents/skills/ig-search-and-download/SKILL.md](.agents/skills/ig-search-and-download/SKILL.md)
+- **Creative Analysis & Scriptwriting**: [.agents/skills/ig-scriptwriter/SKILL.md](.agents/skills/ig-scriptwriter/SKILL.md)
+- **Visual Direction & Shot List**: [.agents/skills/ig-VisualDirector/SKILL.md](.agents/skills/ig-VisualDirector/SKILL.md)
+- **Final Video Stitching & Editing**: [.agents/skills/ig-video-editor/SKILL.md](.agents/skills/ig-video-editor/SKILL.md)
 
 The agent researches and attributes references, develops a sourced Hinglish script and visual, pauses for approval, produces one Flow video per scene, reviews the clips and stitches them. Research and Flow interaction are agent-guided tasks; this is not an unattended background service. Publishing requires a separate instruction.
 
@@ -12,7 +16,7 @@ The assistant can use the local helper to record a review package and assemble i
 
 ```bash
 PY=.tools/instaagent-venv/bin/python
-TOOL=.agents/skills/ig-producer/scripts/production.py
+TOOL=.agents/skills/ig-video-editor/scripts/production.py
 "$PY" "$TOOL" prepare instagram/runs/example --script /absolute/path/to/storyboard.md --visual /absolute/path/to/reference.png --source /absolute/path/to/source-notes.md --scenes 8
 "$PY" "$TOOL" status instagram/runs/example
 # Only after the user explicitly approves the complete package:
